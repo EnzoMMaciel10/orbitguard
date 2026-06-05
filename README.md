@@ -738,7 +738,7 @@ Futuramente, o projeto pode evoluir com:
 
 | Item                  | Link                                        |
 | --------------------- | ------------------------------------------- |
-| Repositório GitHub    | COLE_AQUI_O_LINK_DO_GITHUB                  |
+| Repositório GitHub    | https://github.com/EnzoMMaciel10/orbitguard                  |
 | Swagger Local         | http://localhost:8080/swagger-ui/index.html |
 | H2 Console            | http://localhost:8080/h2-console            |
 | Vídeo de Apresentação | COLE_AQUI_O_LINK_DO_VIDEO                   |
