@@ -736,14 +736,15 @@ Futuramente, o projeto pode evoluir com:
 
 ## Links do Projeto
 
-| Item                  | Link                                        |
-| --------------------- | ------------------------------------------- |
-| Repositório GitHub    | https://github.com/EnzoMMaciel10/orbitguard                  |
-| Swagger Local         | http://localhost:8080/swagger-ui/index.html |
-| H2 Console            | http://localhost:8080/h2-console            |
-| Vídeo de Apresentação | COLE_AQUI_O_LINK_DO_VIDEO                   |
-| Vídeo Pitch           | COLE_AQUI_O_LINK_DO_PITCH                   |
-| Deploy Público        | COLE_AQUI_O_LINK_DO_DEPLOY                  |
+| Item                  | Link                                                                         |
+|-----------------------|------------------------------------------------------------------------------|
+| Repositório GitHub    | https://github.com/EnzoMMaciel10/orbitguard                                  |
+| Swagger Local         | http://localhost:8080/swagger-ui/index.html                                  |
+| H2 Console            | http://localhost:8080/h2-console                                             |
+| Vídeo de Apresentação | COLE_AQUI_O_LINK_DO_VIDEO                                                    |
+| Vídeo Pitch           | COLE_AQUI_O_LINK_DO_PITCH                                                    |
+| Deploy Público        | https://orbitguard-production.up.railway.app                                 |
+| Swagger Público       | https://orbitguard-production.up.railway.app/swagger-ui/index.html            |
 
 ## Integrantes
 
