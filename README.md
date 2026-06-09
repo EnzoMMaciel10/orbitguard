@@ -731,7 +731,7 @@ Futuramente, o projeto pode evoluir com:
 | Swagger/OpenAPI                    | Implementado            |
 | Spring Security                    | Configurado             |
 | JWT                                | Planejado como evolução |
-| Deploy público                     | Pendente                |
+| Deploy público                     | Implementado            |
 | README completo                    | Implementado            |
 
 ## Links do Projeto
@@ -741,8 +741,8 @@ Futuramente, o projeto pode evoluir com:
 | Repositório GitHub    | https://github.com/EnzoMMaciel10/orbitguard                                  |
 | Swagger Local         | http://localhost:8080/swagger-ui/index.html                                  |
 | H2 Console            | http://localhost:8080/h2-console                                             |
-| Vídeo de Apresentação | COLE_AQUI_O_LINK_DO_VIDEO                                                    |
-| Vídeo Pitch           | COLE_AQUI_O_LINK_DO_PITCH                                                    |
+| Vídeo de Apresentação | https://youtu.be/gYTd4MJyfzg                                            |
+| Vídeo Pitch           | https://youtu.be/gYTd4MJyfzg                                               |
 | Deploy Público        | https://orbitguard-production.up.railway.app                                 |
 | Swagger Público       | https://orbitguard-production.up.railway.app/swagger-ui/index.html            |
 
@@ -751,7 +751,7 @@ Futuramente, o projeto pode evoluir com:
 | Nome                      | RM     | Turma  |
 |---------------------------|--------|--------|
 | Enzo Monteiro Maciel      | 563734 | 2TDSPO |
-| Matheus de Almeida SOusa  | 563557 | 2TDSPO |
+| Matheus de Almeida Sousa  | 563557 | 2TDSPO |
 | Gabriel Cabral Mendes Mariano | 563230 | 2TDSPO |
 
 
